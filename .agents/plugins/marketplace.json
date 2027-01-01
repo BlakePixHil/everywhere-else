@@ -1,0 +1,20 @@
+{
+	"name": "everywhere-else",
+	"interface": {
+		"displayName": "Everywhere Else"
+	},
+	"plugins": [
+		{
+			"name": "mod-maker",
+			"source": {
+				"source": "local",
+				"path": "./mod-maker"
+			},
+			"policy": {
+				"installation": "AVAILABLE",
+				"authentication": "ON_INSTALL"
+			},
+			"category": "Games"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "everywhere-else-mods",
+	"version": "1.0.0",
+	"description": "Lets Claude, Codex and other AI apps make mods for Everywhere Else, a free, unofficial fan game.",
+	"type": "module",
+	"private": true,
+	"license": "MIT",
+	"scripts": { "build": "node build.mjs", "test": "node --test \"test/*.test.js\"" },
+	"devDependencies": {
+		"@modelcontextprotocol/client": "2.6.0",
+		"@modelcontextprotocol/server": "2.6.0",
+		"@anthropic-ai/mcpb": "2.1.2",
+		"esbuild": "0.28.2",
+		"jpeg-js": "0.4.4",
+		"zod": "4.6.7"
+	}
+}

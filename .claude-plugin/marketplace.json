@@ -1,0 +1,17 @@
+{
+	"name": "everywhere-else",
+	"owner": {
+		"name": "Everywhere Else",
+		"url": "https://blakelyn.itch.io/everywhere-else"
+	},
+	"metadata": {
+		"description": "Helpers for players of Everywhere Else."
+	},
+	"plugins": [
+		{
+			"name": "mod-maker",
+			"source": "./mod-maker",
+			"description": "Lets Claude, Codex and other AI apps make mods for Everywhere Else, a free, unofficial fan game."
+		}
+	]
+}
