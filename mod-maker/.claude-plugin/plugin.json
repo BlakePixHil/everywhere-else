@@ -1,0 +1,26 @@
+{
+	"name": "mod-maker",
+	"version": "1.0.0",
+	"description": "Lets Claude, Codex and other AI apps make mods for Everywhere Else, a free, unofficial fan game.",
+	"author": {
+		"name": "Everywhere Else",
+		"url": "https://blakelyn.itch.io/everywhere-else"
+	},
+	"homepage": "https://github.com/BlakePixHil/everywhere-else/tree/main/mod-maker",
+	"repository": "https://github.com/BlakePixHil/everywhere-else",
+	"license": "MIT",
+	"keywords": [
+		"game",
+		"mods",
+		"modding",
+		"3d"
+	],
+	"mcpServers": {
+		"everywhere-else": {
+			"command": "node",
+			"args": [
+				"${CLAUDE_PLUGIN_ROOT}/server.js"
+			]
+		}
+	}
+}
